@@ -1,115 +1,163 @@
-# Feature Engineering
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="90">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="90">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="90">
+</p>
 
-**Hands-on Feature Engineering tutorials using Python, Pandas, NumPy & Scikit-learn**
+<h1 align="center">Feature Engineering</h1>
 
-This repository contains practical Jupyter notebooks that teach the fundamentals of **Feature Engineering** — one of the most important steps in any Machine Learning pipeline.
+<p align="center">
+  <b>Hands-on Feature Engineering practice with Python, Pandas & NumPy</b><br>
+  Building strong foundations for Machine Learning through practical feature creation
+</p>
 
-> “Applied machine learning is basically feature engineering.” — Andrew Ng
-
----
-
-## 📁 Repository Structure
-
-| File | Description |
-|------|-------------|
-| `01_Feature_Engineering.ipynb` | Creating new features using arithmetic operations, `np.where`, `np.select`, and conditional logic |
-| `02_Feature_Engineering.ipynb` | Feature creation using `.apply()`, lambda functions, custom functions, and `.map()` |
-| `LICENSE` | MIT License |
-
----
-
-## 📚 What You'll Learn
-
-### Notebook 1 – `01_Feature_Engineering.ipynb`
-- Creating derived features (Total Marks, Average, Percentage, Discounted Price, etc.)
-- Conditional feature creation with `np.where`
-- Nested conditions for multi-level categories (Grade, Performance, Experience Level)
-- Using `np.select` for cleaner multi-condition logic
-
-### Notebook 2 – `02_Feature_Engineering.ipynb`
-- Applying transformations with `.apply()` + lambda
-- Writing custom functions for row-wise feature engineering
-- Creating features based on multiple columns
-- Mapping categorical values using `.map()` (Branch codes → Full names, Ratings → Categories)
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Pandas%20%7C%20NumPy%20%7C%20Scikit--learn-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Level-Beginner%20to%20Intermediate-success" alt="Level">
+  <img src="https://img.shields.io/badge/Focus-Feature%20Creation-blue" alt="Focus">
+  <img src="https://img.shields.io/badge/Format-Jupyter%20Notebooks-orange" alt="Format">
+</p>
 
 ---
 
-## 🛠️ Topics Covered (Current)
+### 📚 Recommended Learning Path
 
-- [x] Feature Creation (Arithmetic & Derived Features)
-- [x] Conditional Features (`np.where`, `np.select`)
-- [x] Row-wise Transformations (`.apply()`)
-- [x] Mapping / Encoding simple categories (`.map()`)
-- [ ] Handling Missing Values
-- [ ] Encoding (One-Hot, Label, Target, etc.)
-- [ ] Feature Scaling & Normalization
-- [ ] Outlier Detection & Treatment
-- [ ] Binning / Discretization
-- [ ] Mathematical Transformations (Log, Power, Box-Cox)
-- [ ] Interaction & Polynomial Features
-- [ ] Date-Time Feature Extraction
-- [ ] Text Feature Engineering
-- [ ] Feature Selection Techniques
-- [ ] Dimensionality Reduction
+Follow this sequence for the best results:
 
-> More advanced notebooks will be added soon.
+| Step | Repository | Focus |
+|:----:|------------|-------|
+| 01 | [Python Essentials](https://github.com/shivamkumar98017/Python-Essential) | Core Python fundamentals |
+| 02 | [Python for AI/ML Foundations](https://github.com/shivamkumar98017/py-aiml-foundations) | Intermediate + Advanced Python |
+| 03 | [SQL Practice](https://github.com/shivamkumar98017/SQL) | Analytical SQL queries |
+| 04 | [NumPy Playground](https://github.com/shivamkumar98017/numpy-playground) | Numerical computing with NumPy |
+| 05 | [Pandas EDA Practice](https://github.com/shivamkumar98017/Pandas-EDA-Practice) | Data Analysis & Exploratory Data Analysis |
+| **06** | **[Feature Engineering](https://github.com/shivamkumar98017/Feature-Engineering)** ← **You are here** | Creating powerful features for ML |
+
+> Complete Pandas EDA Practice first, then start Feature Engineering.
 
 ---
 
-## 🚀 Getting Started
+## Overview
 
-### Prerequisites
+This repository contains carefully structured Jupyter notebooks focused on the practical side of **Feature Engineering**. Feature Engineering is one of the most important skills in Machine Learning — good features often matter more than complex models.
 
-```bash
-pip install numpy pandas scikit-learn jupyter
-```
+The notebooks are designed for learners who already know basic Pandas and want to start creating meaningful features from raw data.
 
-### How to Run
+---
+
+## Learning Objectives
+
+By completing this repository, a learner will be able to:
+
+- Create derived features using arithmetic operations
+- Build conditional features with `np.where` and `np.select`
+- Apply row-wise transformations using `.apply()` and lambda functions
+- Write custom functions for complex feature logic
+- Map categorical values cleanly using `.map()`
+- Think systematically about what new features can improve a model
+
+---
+
+## Topics Covered
+
+| # | Topic | File |
+|---|-------|------|
+| 01 | Feature Creation with Arithmetic & Conditions | `01_Feature_Engineering.ipynb` |
+| 02 | Feature Creation with `.apply()` & `.map()` | `02_Feature_Engineering.ipynb` |
+
+### Detailed Breakdown
+
+**Notebook 1 – `01_Feature_Engineering.ipynb`**
+- Creating Total, Average, Percentage features
+- Applying discounts and price transformations
+- Conditional features using `np.where`
+- Multi-level categories (Grades, Performance levels, Experience bands)
+- Cleaner multi-condition logic with `np.select`
+
+**Notebook 2 – `02_Feature_Engineering.ipynb`**
+- Transformations using `.apply()` + lambda
+- Custom functions for row-wise logic
+- Multi-column feature creation
+- Mapping categories (Branch codes → Full names, Ratings → Labels)
+
+---
+
+## How to Use
 
 1. Clone the repository:
-```bash
-git clone https://github.com/shivamkumar98017/Feature-Engineering.git
-cd Feature-Engineering
-```
+   ```bash
+   git clone https://github.com/shivamkumar98017/Feature-Engineering.git
+   cd Feature-Engineering
+   ```
 
-2. Launch Jupyter Notebook:
-```bash
-jupyter notebook
-```
+2. Install required libraries:
+   ```bash
+   pip install numpy pandas scikit-learn jupyter
+   ```
 
-3. Open any notebook and run the cells sequentially.
+3. Launch Jupyter Notebook:
+   ```bash
+   jupyter notebook
+   ```
 
----
-
-## 📖 Recommended Learning Path
-
-1. Start with **`01_Feature_Engineering.ipynb`** → Master basic feature creation & conditions
-2. Move to **`02_Feature_Engineering.ipynb`** → Learn functional & mapping-based approaches
-3. Practice by modifying the examples with your own datasets
+4. Open the notebooks in order and run the cells sequentially.
 
 ---
 
-## 🤝 Contributing
+## Prerequisites
 
-Feel free to open issues or submit pull requests if you want to:
-- Add more advanced feature engineering techniques
-- Improve explanations or examples
-- Fix bugs or typos
+- Basic Python knowledge
+- Familiarity with Pandas DataFrames
+- Understanding of NumPy basics
 
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+> Recommended: Complete **Pandas EDA Practice** before starting this repository.
 
 ---
 
-## 👨‍💻 Author
+## Tech Stack
+
+- **Python**
+- **Pandas** – Data manipulation
+- **NumPy** – Numerical operations & conditional logic
+- **Jupyter Notebook** – Interactive learning environment
+
+---
+
+## Why This Repository Matters
+
+Feature Engineering is often the difference between an average model and a strong one. Many beginners jump straight to algorithms without learning how to create useful features.
+
+This repository focuses on the practical skill of **creating features from raw data** — the foundation of almost every real-world ML project.
+
+A teacher or interviewer can clearly see:
+- Structured progression from simple to slightly complex feature logic
+- Clean use of Pandas & NumPy patterns
+- Real examples that mirror actual data work
+
+---
+
+## Upcoming Topics
+
+Future notebooks will cover:
+
+- Handling Missing Values
+- Encoding techniques (One-Hot, Label, Ordinal, Target)
+- Feature Scaling & Normalization
+- Outlier Detection & Treatment
+- Binning / Discretization
+- Mathematical Transformations
+- Interaction & Polynomial Features
+- Date-Time Feature Extraction
+- Feature Selection methods
+
+---
+
+## Author
 
 **Shivam Kumar**  
 AI/ML Engineer • Cybersecurity Enthusiast  
-[GitHub](https://github.com/shivamkumar98017) • [LinkedIn](https://www.linkedin.com/in/) • [Instagram](https://www.instagram.com/shivamkumar98017/)
+Motihari, Bihar
 
----
-
-⭐ **If you find this repository helpful, please give it a star!** It motivates me to keep adding more quality content.
+[GitHub](https://github.com/shivamkumar98017) • [Instagram](https://www.instagram.com/shivamkumar98017/) • [LinkedIn](https://www.linkedin.com/in/shivam-kumar-b24677431/) • [X](https://x.com/shivamk344007) • [Email](mailto:shivamk34442@gmail.com)
