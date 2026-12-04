@@ -59,6 +59,8 @@ By completing this repository, a learner will be able to:
 - Convert numerical features into meaningful categories using `pd.cut` and `np.select`
 - Perform binning / discretization on continuous variables (marks, salary, spending, study hours)
 - Create combined features (Total, Average, Percentage) and derive Pass/Fail style labels
+- Calculate and interpret descriptive statistics (mean, median, mode, min, max, standard deviation)
+- Understand the impact of outliers on mean vs median
 - Think systematically about what new features can improve a model
 
 ---
@@ -70,6 +72,7 @@ By completing this repository, a learner will be able to:
 | 01 | Feature Creation with Arithmetic & Conditions | `01_Feature_Engineering.ipynb` |
 | 02 | Feature Creation with `.apply()` & `.map()` | `02_Feature_Engineering.ipynb` |
 | 03 | Categorical Features from Numerical Features | `03_Categorical_features_from_Numerical_Features.ipynb` |
+| 04 | Descriptive Statistics | `04_DesDescriptive_Statistics.ipynb` |
 
 ### Detailed Breakdown
 
@@ -94,6 +97,14 @@ By completing this repository, a learner will be able to:
   - Total Marks, Average Marks, Percentage
   - Pass/Fail result using `np.where`
   - Conditional flags using `.apply()` + lambda
+
+**Notebook 4 – `04_Descriptive_Statistics.ipynb`**
+- Calculating mean (column-wise and student-wise average marks)
+- Understanding median and proving it is robust to outliers (unlike mean)
+- Finding mode for numerical series and categorical columns (Department)
+- Finding minimum and maximum values across subjects
+- Identifying the student with the highest marks in a subject
+- Comparing standard deviation between two distributions
 
 ---
 
