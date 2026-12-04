@@ -56,6 +56,9 @@ By completing this repository, a learner will be able to:
 - Apply row-wise transformations using `.apply()` and lambda functions
 - Write custom functions for complex feature logic
 - Map categorical values cleanly using `.map()`
+- Convert numerical features into meaningful categories using `pd.cut` and `np.select`
+- Perform binning / discretization on continuous variables (marks, salary, spending, study hours)
+- Create combined features (Total, Average, Percentage) and derive Pass/Fail style labels
 - Think systematically about what new features can improve a model
 
 ---
@@ -66,6 +69,7 @@ By completing this repository, a learner will be able to:
 |---|-------|------|
 | 01 | Feature Creation with Arithmetic & Conditions | `01_Feature_Engineering.ipynb` |
 | 02 | Feature Creation with `.apply()` & `.map()` | `02_Feature_Engineering.ipynb` |
+| 03 | Categorical Features from Numerical Features | `03_Categorical_features_from_Numerical_Features.ipynb` |
 
 ### Detailed Breakdown
 
@@ -81,6 +85,15 @@ By completing this repository, a learner will be able to:
 - Custom functions for row-wise logic
 - Multi-column feature creation
 - Mapping categories (Branch codes → Full names, Ratings → Labels)
+
+**Notebook 3 – `03_Categorical_features_from_Numerical_Features.ipynb`**
+- Converting numerical scores into categorical remarks using `np.select`
+- Binning continuous variables with `pd.cut` (Marks → Performance, Salary → Salary bands, Spending → Spending Category, Study Hours → Study Category)
+- Creating string-based features (Full Name, Product ID)
+- End-to-end feature creation on a multi-subject student dataset:
+  - Total Marks, Average Marks, Percentage
+  - Pass/Fail result using `np.where`
+  - Conditional flags using `.apply()` + lambda
 
 ---
 
@@ -146,11 +159,11 @@ Future notebooks will cover:
 - Encoding techniques (One-Hot, Label, Ordinal, Target)
 - Feature Scaling & Normalization
 - Outlier Detection & Treatment
-- Binning / Discretization
 - Mathematical Transformations
 - Interaction & Polynomial Features
 - Date-Time Feature Extraction
 - Feature Selection methods
+- Automated Feature Engineering
 
 ---
 
