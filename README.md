@@ -72,7 +72,7 @@ By completing this repository, a learner will be able to:
 | 01 | Feature Creation with Arithmetic & Conditions | `01_Feature_Engineering.ipynb` |
 | 02 | Feature Creation with `.apply()` & `.map()` | `02_Feature_Engineering.ipynb` |
 | 03 | Categorical Features from Numerical Features | `03_Categorical_features_from_Numerical_Features.ipynb` |
-| 04 | Descriptive Statistics | `04_DesDescriptive_Statistics.ipynb` |
+| 04 | Descriptive Statistics | `04_Descriptive_Statistics.ipynb` |
 
 ### Detailed Breakdown
 
