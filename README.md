@@ -5,16 +5,16 @@
 
 <br/>
 
-<!-- Tech Icons with soft border effect -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="58" height="58" style="border: 2px solid #e2e8f0; border-radius: 12px; padding: 6px; background: #ffffff;" alt="Python"/>
+<!-- Tech Icons - Dark theme style for better visibility -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60" height="60" style="background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 10px;" alt="Python"/>
 &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="58" height="58" style="border: 2px solid #e2e8f0; border-radius: 12px; padding: 6px; background: #ffffff;" alt="Pandas"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="60" height="60" style="background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 10px;" alt="Pandas"/>
 &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="58" height="58" style="border: 2px solid #e2e8f0; border-radius: 12px; padding: 6px; background: #ffffff;" alt="NumPy"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="60" height="60" style="background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 10px;" alt="NumPy"/>
 &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="58" height="58" style="border: 2px solid #e2e8f0; border-radius: 12px; padding: 6px; background: #ffffff;" alt="Jupyter"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="60" height="60" style="background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 10px;" alt="Jupyter"/>
 &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="58" height="58" style="border: 2px solid #e2e8f0; border-radius: 12px; padding: 6px; background: #ffffff;" alt="Scikit-learn"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="60" height="60" style="background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 10px;" alt="Scikit-learn"/>
 
 <br/><br/>
 
