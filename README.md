@@ -5,16 +5,16 @@
 
 <br/>
 
-<!-- Tech Icons -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="55" height="55" alt="Python"/>
+<!-- Tech Icons with soft border effect -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="58" height="58" style="border: 2px solid #e2e8f0; border-radius: 12px; padding: 6px; background: #ffffff;" alt="Python"/>
 &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="55" height="55" alt="Pandas"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="58" height="58" style="border: 2px solid #e2e8f0; border-radius: 12px; padding: 6px; background: #ffffff;" alt="Pandas"/>
 &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="55" height="55" alt="NumPy"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="58" height="58" style="border: 2px solid #e2e8f0; border-radius: 12px; padding: 6px; background: #ffffff;" alt="NumPy"/>
 &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="55" height="55" alt="Jupyter"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="58" height="58" style="border: 2px solid #e2e8f0; border-radius: 12px; padding: 6px; background: #ffffff;" alt="Jupyter"/>
 &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="55" height="55" alt="Scikit-learn"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="58" height="58" style="border: 2px solid #e2e8f0; border-radius: 12px; padding: 6px; background: #ffffff;" alt="Scikit-learn"/>
 
 <br/><br/>
 
@@ -217,7 +217,10 @@ Future notebooks will cover:
 
 ## 👨‍💻 Author
 
-<img src="https://avatars.githubusercontent.com/u/318993960?v=4" width="130" height="130" style="border-radius: 50%; border: 4px solid #3b82f6;" alt="Shivam Kumar"/>
+<!-- Profile Picture with strong border + glow -->
+<img src="https://avatars.githubusercontent.com/u/318993960?v=4" width="140" height="140" style="border-radius: 50%; border: 5px solid #3b82f6; box-shadow: 0 0 0 6px #dbeafe, 0 8px 24px rgba(59, 130, 246, 0.35);" alt="Shivam Kumar"/>
+
+<br/><br/>
 
 ### **Shivam Kumar**
 **AI/ML Engineer • Cybersecurity Enthusiast**  
