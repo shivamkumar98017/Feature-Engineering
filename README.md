@@ -47,27 +47,33 @@ Follow this exact sequence for the best results:
 
 This repository contains carefully structured Jupyter notebooks focused on the practical side of **Feature Engineering** — one of the highest-leverage skills in Machine Learning.
 
-Instead of jumping straight into algorithms, you will learn how to **create meaningful features from raw data** using pure Python, Pandas and NumPy.
+Instead of jumping straight into algorithms, you will learn how to **create meaningful features from raw data** using Python, Pandas and NumPy.
 
-The focus is on **conceptual clarity + hands-on fluency**, so that a serious student can demonstrate structured thinking about features that improve model performance.
+The repository also builds the statistical foundation needed to understand datasets before transforming them, including descriptive statistics, distribution spread, quartiles, potential outliers, and relationships between numerical variables.
+
+The focus is on **conceptual clarity + hands-on fluency**, so that a serious student can demonstrate structured thinking about data and features that can improve model performance.
 
 ---
 
 ## Learning Objectives
 
-By completing this repository, you will be able to:
+By working through this repository, you will learn how to:
 
 - Create derived features using arithmetic operations
 - Build conditional features with `np.where` and `np.select`
 - Apply row-wise transformations using `.apply()` and lambda functions
-- Write clean custom functions for complex feature logic
+- Write clean custom functions for feature logic
 - Map categorical values using `.map()`
 - Convert numerical features into meaningful categories using `pd.cut` & `np.select`
 - Perform binning / discretization on continuous variables
-- Create combined features (Total, Average, Percentage) and derive Pass/Fail style labels
-- Calculate & interpret descriptive statistics (mean, median, mode, min, max, std)
-- Understand the impact of outliers on mean vs median
-- Think systematically about which new features can improve a model
+- Create combined features (Total, Average, Percentage) and derive Pass/Fail-style labels
+- Calculate and interpret mean, median, mode, minimum, and maximum
+- Understand variance, standard deviation, and range as measures of data spread
+- Work with missing-value counts and non-missing observations
+- Calculate percentiles, quantiles, quartiles, and the Interquartile Range (IQR)
+- Identify potential outliers using IQR bounds
+- Explore positive, negative, and no-correlation concepts with numerical examples
+- Understand why statistical analysis is useful before feature selection and model development
 
 ---
 
@@ -78,12 +84,12 @@ By completing this repository, you will be able to:
 | 01 | `01_Feature_Engineering.ipynb` | Feature Creation with Arithmetic & Conditions |
 | 02 | `02_Feature_Engineering.ipynb` | Feature Creation with `.apply()` & `.map()` |
 | 03 | `03_Categorical_features_from_Numerical_Features.ipynb` | Categorical Features from Numerical Features |
-| 04 | `04_Descriptive_Statistics.ipynb` | Descriptive Statistics |
+| 04 | `04_Descriptive_Statistics.ipynb` | Descriptive Statistics, Outliers & Correlation |
 
 ### Detailed Breakdown
 
 **Notebook 1 – Feature Creation with Arithmetic & Conditions**
-- Creating Total, Average, Percentage features
+- Creating Total, Average, and Percentage features
 - Applying discounts and price transformations
 - Conditional features using `np.where`
 - Multi-level categories (Grades, Performance levels, Experience bands)
@@ -101,13 +107,22 @@ By completing this repository, you will be able to:
 - Creating string-based features (Full Name, Product ID)
 - End-to-end feature creation on a multi-subject student dataset
 
-**Notebook 4 – Descriptive Statistics**
-- Calculating mean (column-wise and student-wise average marks)
-- Understanding median and proving it is robust to outliers (unlike mean)
-- Finding mode for numerical series and categorical columns
+**Notebook 4 – Descriptive Statistics, Outliers & Correlation**
+- Calculating mean for individual columns and student-wise average marks
+- Comparing mean and median to understand the effect of outliers
+- Finding mode for numerical Series and categorical columns
 - Finding minimum and maximum values across subjects
 - Identifying the student with the highest marks
-- Comparing standard deviation between two distributions
+- Comparing distributions using variance and standard deviation
+- Counting missing and non-missing values
+- Calculating range (maximum − minimum)
+- Calculating percentiles, quantiles, and quartiles (Q1, Q2, Q3)
+- Calculating the Interquartile Range (IQR)
+- Identifying potential outliers using lower and upper IQR bounds
+- Introducing positive, negative, and no-correlation concepts
+- Calculating correlation between Study Hours and Marks, and Sleep Hours and Marks
+
+> **Note:** The notebook introduces the heading **Correlation & Covariance** and demonstrates correlation calculations. A covariance calculation is not included yet.
 
 ---
 
@@ -135,7 +150,7 @@ By completing this repository, you will be able to:
 - Familiarity with Pandas DataFrames
 - Understanding of NumPy basics
 
-> Recommended: Complete **[Pandas EDA Practice](https://github.com/shivamkumar98017/Pandas-EDA-Practice)** before starting this repository.
+> Recommended: Complete [Pandas EDA Practice](https://github.com/shivamkumar98017/Pandas-EDA-Practice) before starting this repository.
 
 ---
 
@@ -145,7 +160,7 @@ By completing this repository, you will be able to:
 - **Pandas**
 - **NumPy**
 - **Jupyter Notebook / Google Colab**
-- **Scikit-learn** (ready for future feature selection & pipelines)
+- **Scikit-learn** (for future feature selection & pipelines)
 
 ---
 
@@ -153,11 +168,12 @@ By completing this repository, you will be able to:
 
 Feature Engineering is often the difference between an average model and a strong one. Many beginners jump straight to algorithms without learning how to create useful features.
 
-This repository focuses purely on the practical skill of **creating features from raw data** — the foundation of almost every real-world ML project.
+This repository combines practical feature creation with statistical exploration. Understanding distributions, spread, potential outliers, and relationships between variables helps build better decisions when preparing data for machine learning.
 
 A teacher or interviewer can clearly see:
-- Structured progression from simple → slightly complex feature logic
-- Clean use of Pandas & NumPy patterns
+- Structured progression from simple → more complex feature logic
+- Practical use of Pandas & NumPy
+- Statistical analysis on numerical and categorical examples
 - Real examples that mirror actual data work
 
 ---
@@ -166,7 +182,7 @@ A teacher or interviewer can clearly see:
 
 Future notebooks will cover:
 
-- Handling Missing Values
+- Handling Missing Values (imputation and treatment)
 - Encoding techniques (One-Hot, Label, Ordinal, Target)
 - Feature Scaling & Normalization
 - Outlier Detection & Treatment
