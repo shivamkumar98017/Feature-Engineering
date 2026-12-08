@@ -49,7 +49,7 @@ This repository contains carefully structured Jupyter notebooks focused on the p
 
 Instead of jumping straight into algorithms, you will learn how to **create meaningful features from raw data** using Python, Pandas and NumPy.
 
-The repository also builds the statistical foundation needed to understand datasets before transforming them, including descriptive statistics, distribution spread, quartiles, potential outliers, and relationships between numerical variables.
+The repository also builds the statistical foundation needed to understand datasets before transforming them, including descriptive statistics, distribution spread, quartiles, potential outliers, correlation, covariance, and relationships between numerical variables.
 
 The focus is on **conceptual clarity + hands-on fluency**, so that a serious student can demonstrate structured thinking about data and features that can improve model performance.
 
@@ -73,6 +73,8 @@ By working through this repository, you will learn how to:
 - Calculate percentiles, quantiles, quartiles, and the Interquartile Range (IQR)
 - Identify potential outliers using IQR bounds
 - Explore positive, negative, and no-correlation concepts with numerical examples
+- Calculate and interpret covariance and understand its difference from correlation
+- Use `.describe()` for quick statistical summaries of numerical and categorical data
 - Understand why statistical analysis is useful before feature selection and model development
 
 ---
@@ -84,7 +86,7 @@ By working through this repository, you will learn how to:
 | 01 | `01_Feature_Engineering.ipynb` | Feature Creation with Arithmetic & Conditions |
 | 02 | `02_Feature_Engineering.ipynb` | Feature Creation with `.apply()` & `.map()` |
 | 03 | `03_Categorical_features_from_Numerical_Features.ipynb` | Categorical Features from Numerical Features |
-| 04 | `04_Descriptive_Statistics.ipynb` | Descriptive Statistics, Outliers & Correlation |
+| 04 | `04_Descriptive_Statistics.ipynb` | Descriptive Statistics, Outliers, Correlation & Covariance |
 
 ### Detailed Breakdown
 
@@ -107,7 +109,7 @@ By working through this repository, you will learn how to:
 - Creating string-based features (Full Name, Product ID)
 - End-to-end feature creation on a multi-subject student dataset
 
-**Notebook 4 – Descriptive Statistics, Outliers & Correlation**
+**Notebook 4 – Descriptive Statistics, Outliers, Correlation & Covariance**
 - Calculating mean for individual columns and student-wise average marks
 - Comparing mean and median to understand the effect of outliers
 - Finding mode for numerical Series and categorical columns
@@ -121,8 +123,9 @@ By working through this repository, you will learn how to:
 - Identifying potential outliers using lower and upper IQR bounds
 - Introducing positive, negative, and no-correlation concepts
 - Calculating correlation between Study Hours and Marks, and Sleep Hours and Marks
-
-> **Note:** The notebook introduces the heading **Correlation & Covariance** and demonstrates correlation calculations. A covariance calculation is not included yet.
+- Calculating covariance matrix and understanding joint variation
+- Clear comparison: Correlation vs Covariance (strength + direction vs direction only, unit-free vs unit-dependent)
+- Using `.describe()` for quick statistical overview of numerical and categorical columns
 
 ---
 
@@ -168,7 +171,7 @@ By working through this repository, you will learn how to:
 
 Feature Engineering is often the difference between an average model and a strong one. Many beginners jump straight to algorithms without learning how to create useful features.
 
-This repository combines practical feature creation with statistical exploration. Understanding distributions, spread, potential outliers, and relationships between variables helps build better decisions when preparing data for machine learning.
+This repository combines practical feature creation with statistical exploration. Understanding distributions, spread, potential outliers, correlation, covariance, and relationships between variables helps build better decisions when preparing data for machine learning.
 
 A teacher or interviewer can clearly see:
 - Structured progression from simple → more complex feature logic
