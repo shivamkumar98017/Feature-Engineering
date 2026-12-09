@@ -1,4 +1,14 @@
-# Feature Engineering
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="80">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="80">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="80">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" width="80">
+</p>
+
+<h1 align="center">Feature Engineering</h1>
 
 <p align="center">
   <b>A structured, hands-on repository to master Feature Engineering with Python, Pandas & NumPy</b><br>
@@ -83,6 +93,7 @@ By working through this repository, you will learn how to:
 | 05 | `05_Descriptive_Statistics_0_2.ipynb` | Applied Statistics Practice with Student, Sales & Employee Datasets |
 
 ### Detailed Breakdown
+
 
 **Notebook 5 – Applied Descriptive Statistics Practice**
 
@@ -230,7 +241,20 @@ Future notebooks will cover:
 
 ## Author
 
-**Shivam Kumar**
-AI & Data Science | Cybersecurity
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/318993960?v=4" width="120" height="120" style="border-radius: 50%; border: 3px solid #e1e4e8;" alt="Shivam Kumar"/>
+</p>
 
-[GitHub](https://github.com/shivamkumar98017) · [LinkedIn](https://www.linkedin.com/in/shivam-kumar-b24677431/) · [Instagram](https://www.instagram.com/shivamkumar98017/)
+<p align="center">
+  <b>Shivam Kumar</b><br>
+  AI/ML Engineer • Cybersecurity Enthusiast<br>
+  Motihari, Bihar
+</p>
+
+<p align="center">
+  <a href="https://github.com/shivamkumar98017">GitHub</a> •
+  <a href="https://www.instagram.com/shivamkumar98017/">Instagram</a> •
+  <a href="https://www.linkedin.com/in/shivam-kumar-b24677431/">LinkedIn</a> •
+  <a href="https://x.com/shivamk344007">X</a> •
+  <a href="mailto:shivamk34442@gmail.com">Email</a>
+</p>
