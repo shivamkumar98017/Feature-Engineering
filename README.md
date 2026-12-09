@@ -74,6 +74,9 @@ By working through this repository, you will learn how to:
 - Identify potential outliers using IQR bounds
 - Explore positive, negative, and no-correlation concepts with numerical examples
 - Calculate and interpret covariance and understand its difference from correlation
+- Apply descriptive statistics to student, sales, and employee datasets
+- Analyse revenue and salary distributions using aggregation, percentiles, and filtering
+- Calculate correlation between employee experience and performance
 - Use `.describe()` for quick statistical summaries of numerical and categorical data
 - Understand why statistical analysis is useful before feature selection and model development
 
@@ -87,8 +90,22 @@ By working through this repository, you will learn how to:
 | 02 | `02_Feature_Engineering.ipynb` | Feature Creation with `.apply()` & `.map()` |
 | 03 | `03_Categorical_features_from_Numerical_Features.ipynb` | Categorical Features from Numerical Features |
 | 04 | `04_Descriptive_Statistics.ipynb` | Descriptive Statistics, Outliers, Correlation & Covariance |
+| 05 | `05_Descriptive_Statistics_0_2.ipynb` | Applied Statistics Practice with Student, Sales & Employee Datasets |
 
 ### Detailed Breakdown
+
+
+**Notebook 5 – Applied Descriptive Statistics Practice**
+- Using `.describe()` with numerical, object, and all columns
+- Calculating subject-wise averages, student totals, and student-wise average marks
+- Finding top-performing students using maximum average marks
+- Practising median and mode on marks data
+- Measuring spread with variance and standard deviation
+- Using percentiles (including the 75th percentile) to filter high-scoring students
+- Creating sales revenue from quantity × price, then analysing total, average, minimum, and maximum revenue
+- Analysing employee salaries with mean, median, minimum, maximum, total, standard deviation, variance, and quartiles
+- Calculating correlation between employee experience and performance, and checking whether reversing variable order changes the result
+- Filtering employees whose salary is above the dataset average
 
 **Notebook 1 – Feature Creation with Arithmetic & Conditions**
 - Creating Total, Average, and Percentage features
