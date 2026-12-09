@@ -96,16 +96,41 @@ By working through this repository, you will learn how to:
 
 
 **Notebook 5 – Applied Descriptive Statistics Practice**
-- Using `.describe()` with numerical, object, and all columns
-- Calculating subject-wise averages, student totals, and student-wise average marks
-- Finding top-performing students using maximum average marks
-- Practising median and mode on marks data
-- Measuring spread with variance and standard deviation
-- Using percentiles (including the 75th percentile) to filter high-scoring students
-- Creating sales revenue from quantity × price, then analysing total, average, minimum, and maximum revenue
-- Analysing employee salaries with mean, median, minimum, maximum, total, standard deviation, variance, and quartiles
-- Calculating correlation between employee experience and performance, and checking whether reversing variable order changes the result
-- Filtering employees whose salary is above the dataset average
+
+This notebook applies descriptive statistics to three small, practical datasets—students, product sales, and employees. It moves beyond learning statistical methods individually and demonstrates how to use them to answer everyday analytical questions.
+
+**1. Dataset overview and summary statistics**
+- Builds a sample DataFrame containing study hours, marks, sleep hours, names, and departments.
+- Uses `.describe()` to summarise numerical columns.
+- Uses `.describe(include="object")` to inspect categorical columns, including count, unique values, most frequent value, and frequency.
+- Uses `.describe(include="all")` to view a combined summary of all column types.
+
+**2. Student performance analysis**
+- Creates a student dataset with study hours, attendance, and marks in Maths, Science, and English.
+- Calculates subject-wise average marks and each student's total and average marks.
+- Identifies the highest-performing student using average marks.
+- Calculates median and mode to understand the distribution of marks.
+- Uses variance and standard deviation to measure variation in Maths scores.
+- Calculates the 75th percentile and filters students scoring above that threshold.
+
+**3. Product sales and revenue analysis**
+- Creates a sales dataset with product, quantity, and price.
+- Derives revenue for each record using quantity × price.
+- Calculates total and average revenue.
+- Finds the minimum- and maximum-revenue records to compare sales performance.
+
+**4. Employee salary and relationship analysis**
+- Creates an employee dataset containing salary, experience, and performance.
+- Calculates average, median, minimum, maximum, and total salary.
+- Measures salary dispersion using standard deviation and variance.
+- Calculates the 25th, 50th, and 75th salary percentiles and stores them as quartiles.
+- Calculates correlation between experience and performance, and checks that reversing the order of the two variables gives the same correlation.
+- Identifies the employee with the highest salary and filters employees earning above the average salary.
+- Uses `.describe()` to generate numerical, categorical, and combined summaries.
+
+**Key skills demonstrated:** Pandas DataFrame creation, descriptive statistics, aggregation, filtering, derived columns, percentiles, quartiles, revenue analysis, and correlation.
+
+---
 
 **Notebook 1 – Feature Creation with Arithmetic & Conditions**
 - Creating Total, Average, and Percentage features
