@@ -79,6 +79,12 @@ By working through this repository, you will learn how to:
 - Calculate correlation between employee experience and performance
 - Use `.describe()` for quick statistical summaries of numerical and categorical data
 - Understand why statistical analysis is useful before feature selection and model development
+- Sort DataFrames by one or multiple columns in ascending or descending order
+- Control the placement of missing values (`NaN`) while sorting
+- Sort DataFrame indexes and preserve the original data using `.copy()`
+- Apply in-place sorting with `inplace=True` and compare it with returning a sorted DataFrame
+- Detect potential salary outliers using Q1, Q3, IQR, and lower/upper bounds
+- Calculate the mode of employee performance scores
 
 ---
 
@@ -89,8 +95,9 @@ By working through this repository, you will learn how to:
 | 01 | `01_Feature_Engineering.ipynb` | Feature Creation with Arithmetic & Conditions |
 | 02 | `02_Feature_Engineering.ipynb` | Feature Creation with `.apply()` & `.map()` |
 | 03 | `03_Categorical_features_from_Numerical_Features.ipynb` | Categorical Features from Numerical Features |
-| 04 | `04_Descriptive_Statistics.ipynb` | Descriptive Statistics, Outliers, Correlation & Covariance |
+| 04 | `04_Descriptive_Statistics_0.1ipynb` | Descriptive Statistics, Outliers, Correlation & Covariance |
 | 05 | `05_Descriptive_Statistics_0_2.ipynb` | Applied Statistics Practice with Student, Sales & Employee Datasets |
+| 06 | `06_Data_Sorting_and_Descriptive_Stats.ipynb` | DataFrame Sorting, Missing-Value Placement & IQR-Based Outlier Detection |
 
 ### Detailed Breakdown
 
@@ -129,6 +136,38 @@ This notebook applies descriptive statistics to three small, practical datasetsâ
 - Uses `.describe()` to generate numerical, categorical, and combined summaries.
 
 **Key skills demonstrated:** Pandas DataFrame creation, descriptive statistics, aggregation, filtering, derived columns, percentiles, quartiles, revenue analysis, and correlation.
+
+
+**Notebook 6 â€“ Data Sorting & Descriptive Statistics Practice**
+
+This notebook uses employee and student datasets to practise sorting DataFrames and applying selected descriptive-statistics techniques.
+
+**1. Employee salary outlier analysis**
+- Creates an employee dataset with salary, experience, and performance columns.
+- Calculates the first quartile (Q1), third quartile (Q3), and Interquartile Range (IQR) for salaries.
+- Computes lower and upper IQR bounds and filters records that fall outside those bounds as potential salary outliers.
+
+**2. Mode of performance scores**
+- Uses Pandas `.mode()` to find the most frequently occurring employee performance score.
+
+**3. Sorting student records**
+- Creates student DataFrames with marks, attendance, branch, and student names.
+- Sorts records by marks in ascending and descending order.
+- Sorts names alphabetically and in reverse alphabetical order.
+- Compares the original DataFrame with the sorted result.
+- Demonstrates sorting a copy of a DataFrame, assigning a sorted result back to a DataFrame, and using `inplace=True`.
+
+**4. Multi-column sorting**
+- Sorts by marks and attendance together.
+- Applies different sort directions to different columns.
+- Demonstrates priority-based sorting by branch, marks, and attendance.
+
+**5. Sorting with missing values and indexes**
+- Controls where missing marks (`NaN`) appear with `na_position="first"`.
+- Practises ascending and descending sorting when missing values are present.
+- Sorts DataFrame index labels with `.sort_index()` in both directions.
+
+**Key skills demonstrated:** `sort_values()`, `sort_index()`, multi-column sorting, ascending/descending order, `na_position`, `inplace`, DataFrame copying, `.mode()`, quartiles, IQR, and potential outlier filtering.
 
 ---
 
