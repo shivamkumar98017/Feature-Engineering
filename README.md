@@ -101,112 +101,187 @@ By working through this repository, you will learn how to:
 
 ### Detailed Breakdown
 
+The six notebooks below document the concepts, coding exercises, and practical questions currently present in the repository. Examples use student, employee, product, sales, and customer datasets.
 
-**Notebook 5 – Applied Descriptive Statistics Practice**
+**Notebook 1 – Feature Creation with Arithmetic & Conditions**
 
-This notebook applies descriptive statistics to three small, practical datasets—students, product sales, and employees. It moves beyond learning statistical methods individually and demonstrates how to use them to answer everyday analytical questions.
+**1. Understanding derived features**
+- Understand feature engineering through examples such as combining first and last names, calculating total amounts from price and quantity, deriving age from date of birth, and calculating BMI from height and weight.
+- Create total marks by combining subject marks.
+- Calculate average marks and percentage from obtained and maximum marks.
+- Apply a discount to product prices and calculate final prices.
 
-**1. Dataset overview and summary statistics**
-- Builds a sample DataFrame containing study hours, marks, sleep hours, names, and departments.
-- Uses `.describe()` to summarise numerical columns.
-- Uses `.describe(include="object")` to inspect categorical columns, including count, unique values, most frequent value, and frequency.
-- Uses `.describe(include="all")` to view a combined summary of all column types.
+**2. Conditional features with `np.where()`**
+- Generate Pass/Fail labels from marks.
+- Identify attendance eligibility using a minimum attendance threshold.
+- Create nested performance labels such as Excellent, Good, Average, and Needs Improvement.
+- Categorise employee experience into Fresher, Mid-Level, and Senior.
+- Assign student grades from marks.
 
-**2. Student performance analysis**
-- Creates a student dataset with study hours, attendance, and marks in Maths, Science, and English.
-- Calculates subject-wise average marks and each student's total and average marks.
-- Identifies the highest-performing student using average marks.
-- Calculates median and mode to understand the distribution of marks.
-- Uses variance and standard deviation to measure variation in Maths scores.
-- Calculates the 75th percentile and filters students scoring above that threshold.
+**3. Multiple conditions with `np.select()`**
+- Re-create grade categories using ordered conditions and choices.
+- Categorise employee salaries into salary bands.
+- Determine placement-training eligibility when both marks and attendance requirements are met.
+- Convert marks into percentages before applying student eligibility rules.
+- Create multi-condition student categories such as Excellent, Average, and Needs Attention.
 
-**3. Product sales and revenue analysis**
-- Creates a sales dataset with product, quantity, and price.
-- Derives revenue for each record using quantity × price.
-- Calculates total and average revenue.
-- Finds the minimum- and maximum-revenue records to compare sales performance.
+**4. Custom functions and `.apply()`**
+- Add bonus marks using a custom function.
+- Build reusable performance-classification logic.
+- Calculate employee tax under the notebook's example tax slabs and derive salary after tax.
+- Categorise employee experience using a custom function.
+- Apply a bonus-mark transformation using a lambda function.
 
-**4. Employee salary and relationship analysis**
-- Creates an employee dataset containing salary, experience, and performance.
-- Calculates average, median, minimum, maximum, and total salary.
-- Measures salary dispersion using standard deviation and variance.
-- Calculates the 25th, 50th, and 75th salary percentiles and stores them as quartiles.
-- Calculates correlation between experience and performance, and checks that reversing the order of the two variables gives the same correlation.
-- Identifies the employee with the highest salary and filters employees earning above the average salary.
-- Uses `.describe()` to generate numerical, categorical, and combined summaries.
-
-**Key skills demonstrated:** Pandas DataFrame creation, descriptive statistics, aggregation, filtering, derived columns, percentiles, quartiles, revenue analysis, and correlation.
-
-
-**Notebook 6 – Data Sorting & Descriptive Statistics Practice**
-
-This notebook uses employee and student datasets to practise sorting DataFrames and applying selected descriptive-statistics techniques.
-
-**1. Employee salary outlier analysis**
-- Creates an employee dataset with salary, experience, and performance columns.
-- Calculates the first quartile (Q1), third quartile (Q3), and Interquartile Range (IQR) for salaries.
-- Computes lower and upper IQR bounds and filters records that fall outside those bounds as potential salary outliers.
-
-**2. Mode of performance scores**
-- Uses Pandas `.mode()` to find the most frequently occurring employee performance score.
-
-**3. Sorting student records**
-- Creates student DataFrames with marks, attendance, branch, and student names.
-- Sorts records by marks in ascending and descending order.
-- Sorts names alphabetically and in reverse alphabetical order.
-- Compares the original DataFrame with the sorted result.
-- Demonstrates sorting a copy of a DataFrame, assigning a sorted result back to a DataFrame, and using `inplace=True`.
-
-**4. Multi-column sorting**
-- Sorts by marks and attendance together.
-- Applies different sort directions to different columns.
-- Demonstrates priority-based sorting by branch, marks, and attendance.
-
-**5. Sorting with missing values and indexes**
-- Controls where missing marks (`NaN`) appear with `na_position="first"`.
-- Practises ascending and descending sorting when missing values are present.
-- Sorts DataFrame index labels with `.sort_index()` in both directions.
-
-**Key skills demonstrated:** `sort_values()`, `sort_index()`, multi-column sorting, ascending/descending order, `na_position`, `inplace`, DataFrame copying, `.mode()`, quartiles, IQR, and potential outlier filtering.
+**Key skills demonstrated:** derived columns, arithmetic feature creation, percentage calculations, discounts, `np.where()`, `np.select()`, nested conditions, custom functions, `.apply()`, and lambda expressions.
 
 ---
 
-**Notebook 1 – Feature Creation with Arithmetic & Conditions**
-- Creating Total, Average, and Percentage features
-- Applying discounts and price transformations
-- Conditional features using `np.where`
-- Multi-level categories (Grades, Performance levels, Experience bands)
-- Cleaner multi-condition logic with `np.select`
+**Notebook 2 – Row-wise Transformations, Lambda Functions & Mapping**
 
-**Notebook 2 – Feature Creation with `.apply()` & `.map()`**
-- Transformations using `.apply()` + lambda
-- Custom functions for row-wise logic
-- Multi-column feature creation
-- Mapping categories (Branch codes → Full names, Ratings → Labels)
+**1. Series transformations with `.apply()` and lambda**
+- Add five bonus marks to student scores.
+- Calculate product prices including 18% GST.
+- Create Pass/Fail results using a conditional lambda expression.
+- Convert student names to uppercase.
 
-**Notebook 3 – Categorical Features from Numerical Features**
-- Converting numerical scores into categorical remarks using `np.select`
-- Binning continuous variables with `pd.cut` (Marks → Performance, Salary bands, Spending Category, Study Hours)
-- Creating string-based features (Full Name, Product ID)
-- End-to-end feature creation on a multi-subject student dataset
+**2. Row-wise feature creation**
+- Determine placement-training eligibility using both marks and attendance.
+- Implement the same eligibility logic with an inline lambda and a reusable custom function.
+- Calculate each employee's total expenses from rent, food, and travel.
+- Assign Full, Partial, or No Scholarship using marks and family-income conditions.
 
-**Notebook 4 – Descriptive Statistics, Outliers, Correlation & Covariance**
-- Calculating mean for individual columns and student-wise average marks
-- Comparing mean and median to understand the effect of outliers
-- Finding mode for numerical Series and categorical columns
-- Finding minimum and maximum values across subjects
-- Identifying the student with the highest marks
-- Comparing distributions using variance and standard deviation
-- Counting missing and non-missing values
-- Calculating range (maximum − minimum)
-- Calculating percentiles, quantiles, and quartiles (Q1, Q2, Q3)
-- Calculating the Interquartile Range (IQR)
-- Identifying potential outliers using lower and upper IQR bounds
-- Introducing positive, negative, and no-correlation concepts
-- Calculating correlation between Study Hours and Marks, and Sleep Hours and Marks
-- Calculating covariance matrix and understanding joint variation
-- Clear comparison: Correlation vs Covariance (strength + direction vs direction only, unit-free vs unit-dependent)
-- Using `.describe()` for quick statistical overview of numerical and categorical columns
+**3. Categorical mapping with `.map()`**
+- Convert branch codes (CSE, ECE, ME, EE) into full branch names.
+- Convert customer rating values into descriptive rating labels.
+- Convert department codes (IT, HR, FN) into department names.
+
+**Key skills demonstrated:** Series-level `.apply()`, row-wise `DataFrame.apply(axis=1)`, lambda expressions, reusable functions, conditional logic, multi-column calculations, dictionary mapping, and categorical label creation.
+
+---
+
+**Notebook 3 – Categorical Features from Numerical & Text Data**
+
+**1. Converting numerical values into categories**
+- Convert student marks into performance remarks using `np.select()`.
+- Create performance bands with `pd.cut()` and labelled intervals.
+- Categorise employee salaries into Low, Medium, High, and Very High bands.
+- Categorise customer spending into spending levels.
+- Convert study hours into study categories using custom bin edges.
+
+**2. Creating text-based features**
+- Combine first and last names into a Full_Name column.
+- Build Product_ID values by combining category codes and product numbers converted to strings.
+
+**3. Multi-column student feature engineering**
+- Work with a student dataset containing Python marks, SQL marks, attendance, study hours, and assignment marks.
+- Derive total marks from three assessment components.
+- Calculate average marks and percentage.
+- Create a Pass/Fail result column.
+- Create a student-needs indicator based on percentage.
+
+**Key skills demonstrated:** numerical-to-categorical conversion, `np.select()`, `pd.cut()`, bin edges and labels, string concatenation, type conversion, and multi-column derived features.
+
+---
+
+**Notebook 4 – Descriptive Statistics, Distribution & Outlier Analysis**
+
+**1. Central tendency**
+- Calculate mean marks for an individual subject and across numerical columns.
+- Calculate each student's average across Maths, Science, and English.
+- Compare mean and median to demonstrate how an outlier can affect the mean.
+- Calculate mode for numerical marks and categorical department values.
+
+**2. Minimum, maximum, and spread**
+- Find the minimum and maximum marks in one subject and across multiple subjects.
+- Identify the student with the highest Maths marks.
+- Compare two classes with different distributions using mean, variance, and standard deviation.
+- Calculate the range as maximum minus minimum.
+
+**3. Missing-value analysis**
+- Count non-missing values with `.count()`.
+- Count missing values with `.isnull().sum()`.
+- Compare the total number of observations with the non-missing count.
+
+**4. Percentiles, quartiles, and IQR**
+- Calculate median and selected percentiles using `.quantile()`.
+- Calculate the 25th, 50th, 75th, and 90th percentiles.
+- Derive Q1, Q2, and Q3 and calculate the Interquartile Range.
+- Calculate lower and upper IQR bounds and filter potential outliers in marks and salary examples.
+
+**5. Correlation and covariance**
+- Understand positive, negative, and no-correlation examples.
+- Calculate the correlation between study hours and marks, and between sleep hours and marks.
+- Generate a correlation matrix and inspect correlations with marks.
+- Calculate a covariance matrix and interpret joint variation.
+- Compare correlation and covariance in terms of direction, strength, range, and units.
+
+**6. Statistical summaries**
+- Use `.describe()` for numerical columns and selected subsets.
+- Use `.describe(include="object")` for categorical summaries.
+
+**Key skills demonstrated:** mean, median, mode, min/max, range, variance, standard deviation, missing-value counts, percentiles, quartiles, IQR, potential outlier detection, correlation, covariance, and `.describe()`.
+
+---
+
+**Notebook 5 – Applied Descriptive Statistics with Student, Sales & Employee Data**
+
+**1. Dataset summaries**
+- Build a mixed-type dataset with study hours, marks, sleep hours, names, and departments.
+- Compare `.describe()`, `.describe(include="object")`, and `.describe(include="all")`.
+
+**2. Student performance analysis**
+- Calculate subject-wise average marks.
+- Derive each student's total and average marks.
+- Identify the highest-performing student using average marks.
+- Calculate median and mode for Maths marks.
+- Measure variation using variance and standard deviation.
+- Find the 75th percentile and filter students scoring above it.
+
+**3. Product sales and revenue analysis**
+- Create a sales dataset with product, quantity, and price.
+- Derive revenue for each row using quantity multiplied by price.
+- Calculate total and average revenue.
+- Find the records with the lowest and highest revenue.
+
+**4. Employee salary analysis**
+- Calculate average, median, minimum, maximum, and total salary.
+- Measure salary dispersion using standard deviation and variance.
+- Calculate the 25th, 50th, and 75th salary percentiles and assign them to quartile variables.
+- Calculate correlation between employee experience and performance, and compare the result when the variable order is reversed.
+- Identify the highest-paid employee and filter employees earning above the average salary.
+- Generate numerical, categorical, and combined descriptive summaries.
+
+**Key skills demonstrated:** aggregation, row-wise and column-wise statistics, derived columns, filtering, revenue calculations, salary analysis, percentiles, correlation, and descriptive summaries.
+
+---
+
+**Notebook 6 – Data Sorting & Descriptive Statistics Practice**
+
+**1. Employee salary outlier analysis**
+- Create an employee dataset with salary, experience, and performance columns.
+- Calculate Q1, Q3, and IQR for salaries.
+- Compute lower and upper IQR bounds and filter potential salary outliers.
+
+**2. Mode of performance scores**
+- Use Pandas `.mode()` to find the most frequent employee performance score.
+
+**3. Sorting student records**
+- Sort student records by marks in ascending and descending order.
+- Sort student names alphabetically and in reverse alphabetical order.
+- Compare the original DataFrame with the sorted result.
+- Create a copy with `.copy()`, assign sorted data to a DataFrame, and practise `inplace=True`.
+
+**4. Multi-column sorting**
+- Sort by marks and attendance together.
+- Apply different sort directions to different columns.
+- Use branch, marks, and attendance as ordered sorting priorities.
+
+**5. Sorting with missing values and indexes**
+- Sort marks when missing values (`NaN`) are present.
+- Control missing-value placement with `na_position="first"`.
+- Sort DataFrame index labels using `.sort_index()` in ascending and descending order.
+
+**Key skills demonstrated:** `sort_values()`, `sort_index()`, multi-column sorting, ascending/descending order, `na_position`, DataFrame copying, `inplace`, mode, quartiles, IQR, and potential outlier filtering.
 
 ---
 
