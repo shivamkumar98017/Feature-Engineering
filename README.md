@@ -372,3 +372,30 @@ Future notebooks will cover:
   <a href="https://x.com/shivamk344007">X</a> •
   <a href="mailto:shivamk34442@gmail.com">Email</a>
 </p>
+
+
+## How to Work Through This Repository
+
+The current notebooks establish the early stages of a feature-engineering workflow:
+
+1. Create derived columns from existing fields.
+2. Apply conditional logic to construct useful labels and categories.
+3. Use descriptive statistics to understand distributions and relationships.
+4. Practise sorting, filtering, and identifying potential outliers.
+5. Keep track of assumptions behind each transformation.
+
+### Important Distinction
+
+Descriptive statistics and data sorting are supporting skills for feature engineering: they help understand and prepare a dataset, but they are not themselves feature creation. The first three notebooks focus directly on feature creation and transformation; the later notebooks build statistical and data-inspection foundations.
+
+### Quality Checklist for Future Notebooks
+
+- Explain the purpose of each new feature.
+- Show the input columns and the resulting output.
+- Check missing values and unexpected categories.
+- Avoid using information that would not be available at prediction time.
+- Document assumptions and compare the data before and after transformation.
+
+### Continue the Workflow
+
+This repository builds on [Pandas EDA Practice](https://github.com/shivamkumar98017/Pandas-EDA-Practice). The next stages can extend into missing-value treatment, categorical encoding, scaling, transformations, feature selection, and reproducible preprocessing pipelines.
