@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/NumPy-1.x-013243?logo=numpy&logoColor=white" alt="NumPy">
   <img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white" alt="Jupyter">
   <img src="https://img.shields.io/badge/Level-Beginner%20to%20Intermediate-success" alt="Level">
-  <img src="https://img.shields.io/badge/Step-06%20of%2006-blueviolet" alt="Step">
+  <img src="https://img.shields.io/badge/Step-07%20of%2007-blueviolet" alt="Step">
 </p>
 
 ---
@@ -49,7 +49,7 @@ This repository contains carefully structured Jupyter notebooks focused on the p
 
 Instead of jumping straight into algorithms, you will learn how to **create meaningful features from raw data** using Python, Pandas and NumPy.
 
-The repository also builds the statistical foundation needed to understand datasets before transforming them, including descriptive statistics, distribution spread, quartiles, potential outliers, correlation, covariance, and relationships between numerical variables.
+The repository also builds the statistical foundation needed to understand datasets before transforming them, including descriptive statistics, distribution spread, quartiles, potential outliers, correlation, covariance, ranking, and top/bottom-N selection.
 
 The focus is on **conceptual clarity + hands-on fluency**, so that a serious student can demonstrate structured thinking about data and features that can improve model performance.
 
@@ -85,6 +85,10 @@ By working through this repository, you will learn how to:
 - Apply in-place sorting with `inplace=True` and compare it with returning a sorted DataFrame
 - Detect potential salary outliers using Q1, Q3, IQR, and lower/upper bounds
 - Calculate the mode of employee performance scores
+- Rank values with `Series.rank()` using different methods (`average`, `min`, `max`, `dense`, `first`)
+- Create rank-based features for marks, attendance, and salary
+- Retrieve top-N and bottom-N rows with `nlargest()`, `nsmallest()`, and `sort_values().head()`
+- Break ties while ranking or selecting top rows using secondary sort keys
 
 ---
 
@@ -98,10 +102,11 @@ By working through this repository, you will learn how to:
 | 04 | `04_Descriptive_Statistics_0.1ipynb` | Descriptive Statistics, Outliers, Correlation & Covariance |
 | 05 | `05_Descriptive_Statistics_0_2.ipynb` | Applied Statistics Practice with Student, Sales & Employee Datasets |
 | 06 | `06_Data_Sorting_and_Descriptive_Stats.ipynb` | DataFrame Sorting, Missing-Value Placement & IQR-Based Outlier Detection |
+| 07 | `07_Pandas_Ranking_and_Top_Bottom_N.ipynb` | Ranking with `.rank()` & Selecting Top/Bottom-N Records |
 
 ### Detailed Breakdown
 
-The six notebooks below document the concepts, coding exercises, and practical questions currently present in the repository. Examples use student, employee, product, sales, and customer datasets.
+The seven notebooks below document the concepts, coding exercises, and practical questions currently present in the repository. Examples use student, employee, product, sales, and customer datasets.
 
 **Notebook 1 – Feature Creation with Arithmetic & Conditions**
 
@@ -285,6 +290,32 @@ The six notebooks below document the concepts, coding exercises, and practical q
 
 ---
 
+**Notebook 7 – Ranking & Top/Bottom-N Selection**
+
+**1. Basic ranking with `.rank()`**
+- Assign ranks to student marks (default ascending / average method).
+- Rank from highest to lowest using `ascending=False`.
+- Sort the DataFrame by the newly created Rank column.
+
+**2. Handling ties with different rank methods**
+- `method='min'` — tied values share the minimum rank; subsequent ranks are skipped.
+- `method='dense'` — tied values share a rank and the next rank continues without gaps.
+- `method='first'` — ties are broken by the order of appearance in the data.
+- Compare how the same marks receive different ranks under each method.
+
+**3. Multi-column ranking**
+- Create separate rank columns for Marks and Attendance using dense ranking.
+- Rank employee salaries (highest salary = rank 1).
+
+**4. Selecting Top-N and Bottom-N records**
+- Retrieve the highest 3 marks using `sort_values(...).head(3)` and `nlargest(3, "Marks")`.
+- Retrieve the lowest 3 marks using `sort_values(...).head(3)` and `nsmallest(3, "Marks")`.
+- Select Top-4 students while breaking ties alphabetically on the student name.
+
+**Key skills demonstrated:** `Series.rank()`, rank methods (`average`, `min`, `dense`, `first`), ascending vs descending ranks, multi-column rank features, `nlargest()`, `nsmallest()`, multi-key sorting for top-N selection, and rank-based feature creation useful for modelling.
+
+---
+
 ## How to Use
 
 1. **Clone the repository**
@@ -327,12 +358,13 @@ The six notebooks below document the concepts, coding exercises, and practical q
 
 Feature Engineering is often the difference between an average model and a strong one. Many beginners jump straight to algorithms without learning how to create useful features.
 
-This repository combines practical feature creation with statistical exploration. Understanding distributions, spread, potential outliers, correlation, covariance, and relationships between variables helps build better decisions when preparing data for machine learning.
+This repository combines practical feature creation with statistical exploration. Understanding distributions, spread, potential outliers, correlation, covariance, ranking, and relationships between variables helps build better decisions when preparing data for machine learning.
 
 A teacher or interviewer can clearly see:
 - Structured progression from simple → more complex feature logic
 - Practical use of Pandas & NumPy
 - Statistical analysis on numerical and categorical examples
+- Rank-based features and top/bottom-N selection techniques
 - Real examples that mirror actual data work
 
 ---
@@ -382,11 +414,12 @@ The current notebooks establish the early stages of a feature-engineering workfl
 2. Apply conditional logic to construct useful labels and categories.
 3. Use descriptive statistics to understand distributions and relationships.
 4. Practise sorting, filtering, and identifying potential outliers.
-5. Keep track of assumptions behind each transformation.
+5. Rank observations and select top/bottom-N records for analysis or feature creation.
+6. Keep track of assumptions behind each transformation.
 
 ### Important Distinction
 
-Descriptive statistics and data sorting are supporting skills for feature engineering: they help understand and prepare a dataset, but they are not themselves feature creation. The first three notebooks focus directly on feature creation and transformation; the later notebooks build statistical and data-inspection foundations.
+Descriptive statistics, data sorting, and ranking are supporting skills for feature engineering: they help understand and prepare a dataset, but they are not themselves pure feature creation. The first three notebooks focus directly on feature creation and transformation; the later notebooks build statistical, sorting, and ranking foundations that feed into better feature decisions.
 
 ### Quality Checklist for Future Notebooks
 
@@ -398,4 +431,4 @@ Descriptive statistics and data sorting are supporting skills for feature engine
 
 ### Continue the Workflow
 
-This repository builds on [Pandas EDA Practice](https://github.com/shivamkumar98017/Pandas-EDA-Practice). The next stages can extend into missing-value treatment, categorical encoding, scaling, transformations, feature selection, and reproducible preprocessing pipelines.
+This repository builds the practical foundation needed before moving into more advanced feature-engineering techniques listed under Upcoming Topics.
