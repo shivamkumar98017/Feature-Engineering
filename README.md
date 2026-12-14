@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/NumPy-1.x-013243?logo=numpy&logoColor=white" alt="NumPy">
   <img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white" alt="Jupyter">
   <img src="https://img.shields.io/badge/Level-Beginner%20to%20Intermediate-success" alt="Level">
-  <img src="https://img.shields.io/badge/Step-07%20of%2007-blueviolet" alt="Step">
+  <img src="https://img.shields.io/badge/Step-08%20of%2008-blueviolet" alt="Step">
 </p>
 
 ---
@@ -89,6 +89,9 @@ By working through this repository, you will learn how to:
 - Create rank-based features for marks, attendance, and salary
 - Retrieve top-N and bottom-N rows with `nlargest()`, `nsmallest()`, and `sort_values().head()`
 - Break ties while ranking or selecting top rows using secondary sort keys
+- Rank employees by salary and sort employee records by department, salary, performance, and experience
+- Identify highest-paid and lowest-paid employees and retrieve top-N salary records
+- Filter students by branch and calculate branch-specific average marks
 
 ---
 
@@ -102,11 +105,12 @@ By working through this repository, you will learn how to:
 | 04 | `04_Descriptive_Statistics_0.1ipynb` | Descriptive Statistics, Outliers, Correlation & Covariance |
 | 05 | `05_Descriptive_Statistics_0_2.ipynb` | Applied Statistics Practice with Student, Sales & Employee Datasets |
 | 06 | `06_Data_Sorting_and_Descriptive_Stats.ipynb` | DataFrame Sorting, Missing-Value Placement & IQR-Based Outlier Detection |
-| 07 | `07_Pandas_Ranking_and_Top_Bottom_N.ipynb` | Ranking with `.rank()` & Selecting Top/Bottom-N Records |
+| 07 | `07_Pandas_Ranking_and_Top_Bottom_N_0.1.ipynb` | Ranking with `.rank()` & Selecting Top/Bottom-N Records |
+| 08 | `08_Pandas_Ranking_and_Top_Bottom_N_0.2.ipynb` | Employee Ranking, Multi-Column Sorting & Branch-Wise Marks Analysis |
 
 ### Detailed Breakdown
 
-The seven notebooks below document the concepts, coding exercises, and practical questions currently present in the repository. Examples use student, employee, product, sales, and customer datasets.
+The eight notebooks below document the concepts, coding exercises, and practical questions currently present in the repository. Examples use student, employee, product, sales, and customer datasets.
 
 **Notebook 1 – Feature Creation with Arithmetic & Conditions**
 
@@ -290,7 +294,7 @@ The seven notebooks below document the concepts, coding exercises, and practical
 
 ---
 
-**Notebook 7 – Ranking & Top/Bottom-N Selection**
+**Notebook 7 – Ranking & Top/Bottom-N Selection (Part 1)**
 
 **1. Basic ranking with `.rank()`**
 - Assign ranks to student marks (default ascending / average method).
@@ -313,6 +317,33 @@ The seven notebooks below document the concepts, coding exercises, and practical
 - Select Top-4 students while breaking ties alphabetically on the student name.
 
 **Key skills demonstrated:** `Series.rank()`, rank methods (`average`, `min`, `dense`, `first`), ascending vs descending ranks, multi-column rank features, `nlargest()`, `nsmallest()`, multi-key sorting for top-N selection, and rank-based feature creation useful for modelling.
+
+---
+
+**Notebook 8 – Ranking, Sorting & Applied Analysis (Part 2)**
+
+**1. Employee salary ranking**
+- Create an employee dataset with employee names, departments, and salaries.
+- Generate a salary-rank feature using `rank(ascending=False, method="dense")`.
+- Display employees in descending salary order.
+
+**2. Multi-column student sorting**
+- Sort student records using student names and marks as multiple sorting keys.
+- Apply different sort directions to different columns.
+- Select the first three records after sorting.
+
+**3. Employee salary and performance analysis**
+- Sort employees by name and salary in ascending or descending order.
+- Identify the highest-paid and lowest-paid employees using filtering, `nlargest()`, and `nsmallest()`.
+- Sort employees by department and salary, using ascending department order and descending salary order.
+- Retrieve the three highest-paid employees using two approaches.
+- Create dense salary ranks and sort employees by performance and experience.
+
+**4. Branch-wise student marks analysis**
+- Calculate the average marks of all students.
+- Filter CSE and MECH students and calculate each branch's average marks.
+
+**Key skills demonstrated:** dense ranking, salary-based ranking, multi-column sorting, sorting with mixed ascending/descending priorities, highest/lowest record selection, top-N salary analysis, filtering by category, and conditional average calculations.
 
 ---
 
