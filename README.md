@@ -397,6 +397,18 @@ A reviewer can clearly observe:
 
 ---
 
+## Learning Map
+
+```mermaid
+flowchart TD
+ A["Feature Creation"] --> B["Conditional & Custom Transformations"]
+ B --> C["Categorical Feature Engineering"]
+ C --> D["Descriptive Statistics"]
+ D --> E["Outliers & Correlation"]
+ E --> F["Sorting & Ranking"]
+ F --> G["Applied Feature Analysis"]
+```
+
 ## What I Practised & Learned
 
 The feature-engineering and statistics notebooks use student, product, sales, and employee examples to practise transforming raw columns into useful analytical features. The work demonstrates:
