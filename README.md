@@ -397,6 +397,23 @@ A reviewer can clearly observe:
 
 ---
 
+## What I Practised & Learned
+
+The feature-engineering and statistics notebooks use student, product, sales, and employee examples to practise transforming raw columns into useful analytical features. The work demonstrates:
+
+- Creating derived columns such as total marks, averages, percentages, discounted prices, and other calculated values.
+- Building rule-based labels with `np.where()` and `np.select()`, including pass/fail, eligibility, performance, grade, and experience categories.
+- Applying transformations with `Series.apply()`, lambda functions, custom functions, and row-wise `DataFrame.apply()`.
+- Mapping and converting numerical values into meaningful categories.
+- Calculating descriptive statistics, including mean, median, mode, minimum, maximum, variance, standard deviation, range, percentiles, and quartiles.
+- Exploring distributions, IQR-based outlier boundaries, correlation, and covariance.
+- Sorting data by one or multiple columns, handling missing values during sorting, and sorting indexes.
+- Ranking values with different ranking methods and retrieving top-N and bottom-N records.
+- Using secondary sort keys to resolve ties and compare employees or students across multiple measures.
+- Applying statistical summaries and ranking techniques to student, sales, and employee datasets.
+
+These practice outcomes reflect the topics present in the notebooks; they do not imply that a machine-learning model has been trained or evaluated.
+
 ## Author
 
 <p align="center">
