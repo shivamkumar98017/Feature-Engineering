@@ -411,11 +411,11 @@ flowchart TD
 
 ## What I Practised & Learned
 
-I used student, product, sales, and employee examples to practise turning existing columns into features that could make a dataset more informative. For instance, I created totals and percentages from marks, calculated final prices after discounts, and built rule-based labels for pass/fail, eligibility, grades, and experience levels. Working through both `np.where()` and `np.select()` helped me understand how to translate a business rule into a new column.
+I used student, product, sales, and employee datasets to create features such as total marks, averages, percentages, discounted prices, eligibility labels, and performance categories. I practised conditional transformations with `np.where()` and `np.select()`, as well as custom functions, `.apply()`, and mapping. The statistics notebooks then extended this work into percentiles, quartiles, IQR-based outlier checks, correlation, covariance, sorting, and ranking.
 
-The statistics exercises added another layer: I compared mean and median, explored percentiles and quartiles, and used the Interquartile Range (IQR) to identify potential outliers in salary and marks data. I also practised ranking students and employees, resolving ties with different ranking methods, and selecting top- or bottom-performing records.
+**What I understood:** A derived feature is only useful when its definition matches the question. For example, a student's total marks and average marks describe performance differently, while a threshold-based label simplifies a numerical score into a category. In the applied student exercise, I calculated subject averages and each student's total and average; Neha had the highest average in that sample at 91.0. I also saw why mean and median should be considered together, and how the 75th percentile can define a threshold for selecting higher-scoring records.
 
-My main takeaway was that feature engineering is not just adding columns. It also means checking distributions, understanding what a feature represents, and making sure the transformation answers a meaningful question. These notebooks focus on feature creation and analysis; they do not claim that a machine-learning model has been trained or evaluated.
+**What challenged me:** Interpreting statistics rather than treating them as buttons to press. A high correlation does not by itself prove that one variable causes another, and an IQR boundary flags a *potential* outlier rather than proving that a value is wrong. Ranking also needs a deliberate tie-handling rule. These notebooks have strengthened my feature-creation and exploratory-statistics practice; they do not represent a trained or evaluated machine-learning model.
 
 ## Author
 
